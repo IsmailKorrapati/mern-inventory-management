@@ -1,168 +1,181 @@
-# Inventory Management System
+MERN Inventory Management System
 
-A full-stack Inventory Management System built using the MERN stack (MongoDB, Express.js, React.js, and Node.js).
+A full-stack Inventory Management System built using the MERN stack (MongoDB, Express.js, React.js, and Node.js). The application helps users manage products, monitor stock levels, and track inventory efficiently.
 
-The application helps users manage inventory, track product quantities, monitor low-stock items, and maintain product records through an interactive dashboard.
+Features
 
-## Features
+Add new products to inventory.
 
-- Add new products.
-- View all products.
-- View individual product details through the API.
-- Update existing products.
-- Delete products.
-- Search products by name, SKU, or category.
-- Monitor total products and stock quantities.
-- Calculate total inventory value.
-- Identify low-stock products using reorder levels.
-- Responsive dashboard interface.
+View all available products.
 
-## Technology Stack
+Edit existing product details.
 
-### Frontend
-- React.js
-- Vite
-- Axios
-- CSS
+Delete products.
 
-### Backend
-- Node.js
-- Express.js
-- MongoDB
-- Mongoose
+Search products by name or SKU.
 
-### API Testing
-- Postman
+Monitor total products and inventory quantity.
 
-## Project Structure
+Identify low-stock products using reorder levels.
 
-```text
-frigga-inventory-management/
-│
+Responsive dashboard interface.
+
+Tech Stack
+
+Frontend
+
+React.js
+
+Vite
+
+Axios
+
+CSS
+
+Backend
+
+Node.js
+
+Express.js
+
+MongoDB
+
+Mongoose
+
+Project Structure
+
+mern-inventory-management/
 ├── backend/
 │   ├── config/
 │   │   └── db.js
-│   ├── models/
-│   │   └── Product.js
 │   ├── controllers/
 │   │   └── productController.js
+│   ├── models/
+│   │   └── Product.js
 │   ├── routes/
 │   │   └── productRoutes.js
 │   ├── .env
-│   ├── server.js
-│   └── package.json
+│   ├── package.json
+│   └── server.js
 │
 ├── frontend/
+│   ├── public/
 │   ├── src/
 │   │   ├── App.jsx
 │   │   ├── App.css
 │   │   ├── index.css
 │   │   └── main.jsx
-│   ├── package.json
-│   └── index.html
+│   └── package.json
 │
-└── README.md
-```
+└── .gitignore
 
-## Installation and Setup
+Installation and Setup
 
-### Prerequisites
+1. Clone the repository
 
-- Node.js and npm
-- MongoDB Atlas account or MongoDB instance
-- Git
+git clone https://github.com/IsmailKorrapati/mern-inventory-management.git
+cd mern-inventory-management
 
-### 1. Clone the repository
+2. Configure the backend
 
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd frigga-inventory-management
-```
-
-### 2. Backend Setup
-
-```bash
 cd backend
 npm install
-```
 
-Create a `.env` file inside the backend folder:
+Create a .env file inside the backend directory:
 
-```env
 PORT=5000
 MONGODB_URI=your_mongodb_connection_string
-```
+
+Replace the placeholder with your MongoDB connection string.
 
 Start the backend:
 
-```bash
 npm run dev
-```
 
-Backend runs at:
+The backend runs at:
 
-`http://localhost:5000`
+http://localhost:5000
 
-### 3. Frontend Setup
+3. Configure the frontend
 
-Open another terminal:
+Open a second terminal:
 
-```bash
 cd frontend
 npm install
 npm run dev
-```
 
-Frontend runs at:
+Open the Vite URL displayed in the terminal, usually:
 
-`http://localhost:5173`
+http://localhost:5173
 
-## API Endpoints
+API Endpoints
 
-Base URL: `http://localhost:5000/api/products`
+Base URL: http://localhost:5000/api/products
 
-| Method | Endpoint | Description |
-|---|---|---|
-| POST | / | Create a product |
-| GET | / | Retrieve all products |
-| GET | /:id | Retrieve a product by ID |
-| PUT | /:id | Update a product |
-| DELETE | /:id | Delete a product |
+Method
 
-## Low Stock Management
+Endpoint
 
-The application identifies products whose available quantity is less than or equal to their configured reorder level.
+Description
 
-These products are marked as Low Stock on the dashboard.
+POST
 
-## Dashboard Statistics
+/
 
-The dashboard displays:
+Create a product
 
-- Total number of products.
-- Total stock units.
-- Number of low-stock products.
-- Total inventory value.
+GET
 
-## Testing
+/
 
-Backend API endpoints were tested using Postman.
+Retrieve all products
 
-Frontend functionality was tested through the React dashboard, including:
+GET
 
-- Product creation.
-- Product searching.
-- Product editing.
-- Product deletion.
-- Low-stock detection.
-- Inventory statistics.
+/:id
 
-## Security
+Retrieve a product by ID
 
-- MongoDB credentials are stored in environment variables.
-- The `.env` file should never be committed to GitHub.
-- The `.gitignore` file should exclude environment files and dependency folders.
+PUT
 
-## Author
+/:id
 
-Developed as part of the Frigga Cloud Software Developer Intern practical assessment.
+Update a product
+
+DELETE
+
+/:id
+
+Delete a product
+
+Inventory Management
+
+Each product includes:
+
+Product name
+
+SKU
+
+Description
+
+Category
+
+Price
+
+Quantity
+
+Reorder level
+
+Products are identified as low stock when their available quantity reaches or falls below their configured reorder level.
+
+Security
+
+Environment variables are used for database configuration.
+
+Sensitive .env files are excluded from Git using .gitignore.
+
+Author
+
+Ismail Korrapati
+
+GitHub: https://github.com/IsmailKorrapati
