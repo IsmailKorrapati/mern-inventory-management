@@ -209,3 +209,17 @@ GitHub: https://github.com/IsmailKorrapati
 📌 Project Status
 
 Core inventory management functionality implemented and tested, including product creation, retrieval, updating, deletion, searching, and low-stock monitoring.
+
+## 📸 Application Screenshots
+
+### 1. Inventory Dashboard
+![Inventory Dashboard](frontend/public/screenshots/dashboard.png)
+
+### 2. Add Product
+![Add Product](frontend/public/screenshots/add-product.png)
+
+### 3. Low Stock Alert
+![Low Stock Alert](frontend/public/screenshots/low-stock.png)
+
+### 4. Search Products
+![Search Products](frontend/public/screenshots/search-product.png)
